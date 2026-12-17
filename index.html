@@ -161,6 +161,8 @@ window.KEYS = {
 2022: 'BDDBDABCCBADBDCDDCBCACBADABDADBCDABBDBADDDAABBADC',
 2024: 'DDBCBCCABDBCCDAACABDBBADADDDCAAADCCBDDCCACCBDDADBBBABBBCDBAD'
 };
+/* ECEP 2025 (propuesta, no oficial): clave del documento entregado por la docente. La 24 no tiene alternativas («-»). */
+KEYS[2025] = 'AABCACBCCACCBBDACBADBAA-BBABBD';
 
 </script>
 <script>
@@ -1243,6 +1245,90 @@ OADD([
 
 </script>
 <script>
+/* ECEP 2025 (propuesta): reconstruida por docentes, aún no publicada por el CPEIP. Clave según el documento entregado.
+   Repetidas de años anteriores (se suman como ocurrencia 2025, conservando las estadísticas de esas preguntas):
+   3←2024-3, 6 y 9←2024-7 (la 6 es una versión incompleta de la 9), 8←2024-6, 15←2024-14, 16←2024-15, 20←2024-33,
+   22←2024-41, 23←2017-14, 25←2019-19, 30←2024-45.
+   Se omite la 24 (sangrado de nariz): el documento no trae enunciado ni alternativas. */
+REP.push(['2024-3', 2025, 3], ['2024-7', 2025, 6], ['2024-6', 2025, 8], ['2024-7', 2025, 9], ['2024-14', 2025, 15], ['2024-15', 2025, 16],
+ ['2024-33', 2025, 20], ['2024-41', 2025, 22], ['2017-14', 2025, 23], ['2019-19', 2025, 25], ['2024-45', 2025, 30]);
+OADD([
+{ y: [2025], n: 1, d: '3.3', t: 'Resistencia aeróbica en 5° Básico', a: 0,
+  s: '<p>¿Qué prueba estandarizada es adecuada para evaluar la resistencia aeróbica en estudiantes de quinto básico?</p>',
+  o: ['Caminata de ida y vuelta de 6 minutos.', 'Test de abdominales en 30 segundos.', 'Test de velocidad de 20 metros.', 'Flexión profunda de tronco sentado.'],
+  x: ['Una prueba de 6 minutos de desplazamiento continuo (test de caminata de 6 minutos) mide la capacidad aeróbica y es segura para esa edad.', 'Mide la fuerza-resistencia abdominal.', 'Mide la velocidad de desplazamiento.', 'Mide la flexibilidad.'] },
+{ y: [2025], n: 2, d: '3.1', t: 'Giro en la viga: demostrar y observar', a: 0,
+  s: '<p>En 5° Básico se inicia la gimnasia artística. En la tercera clase, el propósito es que los estudiantes se adapten a los movimientos y resuelvan problemas motrices con patrones básicos de tiempo y espacio, como un giro sobre la viga de equilibrio. El docente <b>demuestra y ejecuta el giro</b> para que luego lo ejecuten sus estudiantes <b>mientras él observa</b>.</p><p>¿Qué tipo de enseñanza decidió emplear?</p>',
+  o: ['La asignación de tareas.', 'La enseñanza en pequeños grupos.', 'El descubrimiento guiado.', 'La resolución de problemas.'],
+  x: ['El profesor presenta un modelo y los estudiantes practican la tarea asignada mientras él observa y retroalimenta: asignación de tareas (estilo de práctica).', 'No hay grupos con roles.', 'No hay preguntas que lleven a descubrir el giro.', 'No hay varias soluciones: se reproduce un modelo.'] },
+{ y: [2025], n: 4, d: '3.2', t: 'Cueca sin instrucciones: fase autónoma', a: 2,
+  s: '<p>En 6° Básico, los estudiantes han practicado intensivamente la cueca para el acto de Fiestas Patrias. Perfeccionaron la coreografía, la sincronización y la expresividad, y ya la ejecutan <b>de manera independiente</b>, sin instrucciones detalladas ni guía constante: recuerdan la secuencia completa y la bailan con gracia y expresión.</p><p>¿En qué fase de aprendizaje se encuentran?</p>',
+  o: ['Fase cognoscitiva.', 'Fase asociativa.', 'Fase autónoma.', 'Fase de habilidades motrices especializadas.'],
+  x: ['Es la fase de comprender la tarea, con muchos errores.', 'En la asociativa aún se refina con apoyo.', 'Ejecutan automáticamente, sin guía, y pueden atender a la expresión: es la fase autónoma (Fitts y Posner).', 'Es una fase del desarrollo motor (Gallahue), no del aprendizaje motor.'] },
+{ y: [2025], n: 5, d: '3.1', t: 'Cuándo intervenir: conducción mirando abajo', a: 0,
+  s: '<p>En básquetbol, el docente enseña la conducción y el pase. Algunos estudiantes conducen mirando constantemente hacia abajo, lo que dificulta la toma de decisiones.</p><p>¿En qué momento debe intervenir para favorecer la anticipación y la toma de decisiones?</p>',
+  o: ['Cuando va a dar el pase, mirando la posición del defensor.', 'Cuando conduce el balón y corre hacia el aro.', 'Cuando recibe el balón y lo controla con ambas manos.', 'Cuando finaliza la actividad y realiza una retroalimentación grupal.'],
+  x: ['La decisión ocurre al pasar: intervenir ahí, pidiendo mirar al defensor, conecta la mirada al frente con la anticipación.', 'Es un momento de ejecución, no de decisión de pase.', 'Aún no hay una decisión que tomar.', 'Es tarde: la retroalimentación debe darse en la situación.'] },
+{ y: [2025], n: 7, d: '3.2', t: 'Segura, coordinada y con pocos errores', a: 1,
+  s: '<p>A medida que avanza la clase, la docente evidencia que la mayoría de los estudiantes realiza la tarea de forma <b>segura y coordinada</b>, con un <b>mínimo de errores</b>.</p><p>Según las etapas del aprendizaje motor, ¿qué fase trabajó la docente?</p>',
+  o: ['Fase cognoscitiva.', 'Fase asociativa.', 'Fase autónoma.', 'Fase de exploración.'],
+  x: ['La cognitiva tiene muchos errores.', 'Clave de la propuesta. La ejecución se vuelve consistente y con pocos errores: es el refinamiento propio de la fase asociativa.', 'Distractor fuerte: en la autónoma, además, el gesto es automático y se aplica en el juego, algo que el enunciado no muestra.', 'Es una etapa del proceso de enseñanza, no de Fitts y Posner.'] },
+{ y: [2025], n: 10, d: '3.1', t: 'Conducción: no todos logran el objetivo', a: 0,
+  s: '<p>En 6° Básico, para mejorar la conducción en fútbol, grupos de 6 en hilera conducen de a uno entre obstáculos, ida y vuelta, variando el pie y la superficie de contacto, durante un tiempo fijo. Al terminar, no todos lograron el objetivo: los más hábiles son más rápidos que quienes tienen dificultades.</p><p>¿Qué adaptación debe adoptar el docente?</p>',
+  o: ['Establecer niveles de dificultad acordes a las habilidades de los estudiantes.', 'Implementar rotación por estaciones con distintos enfoques (velocidad, precisión, control).', 'Incorporar colaboración y retroalimentación entre pares.', 'Implementar estrategias de evaluación formativa continua.'],
+  x: ['Diferenciar la dificultad (distancias, obstáculos, superficies) permite que todos logren el objetivo a su nivel.', 'Cambia la organización, pero no atiende la diferencia de habilidad.', 'Ayuda, pero no adapta la tarea.', 'Es evaluación, no una adaptación de la actividad.'] },
+{ y: [2025], n: 11, d: '3.1', t: 'Juegos de persecución: zonas de descanso', a: 2,
+  s: '<p>En una clase para mejorar la resistencia con juegos de persecución, varios estudiantes se detienen a descansar y abandonan la actividad sin seguir la secuencia entregada.</p><p>¿Qué estrategia debe usar el docente en las próximas clases?</p>',
+  o: ['Dar tiempos de recuperación sentados al costado y que vuelvan cuando decidan.', 'Permitir que descansen cuando lo estimen y se integren cuando quieran.', 'Crear, como parte del juego, zonas de descanso para recuperarse en movimiento, y que el profesor determine cuándo se reintegran.', 'Permitir que se hidraten y caminen alrededor y que vuelvan cuando decidan.'],
+  x: ['Detenerse por completo y volver a voluntad corta la continuidad.', 'Deja el control del esfuerzo en el estudiante.', 'Integra la pausa activa al juego y el docente regula el esfuerzo: se mantiene la continuidad y se controla la carga.', 'El regreso queda a voluntad del estudiante.'] },
+{ y: [2025], n: 12, d: '1.1', t: 'Fútbol en 5° Básico (clave 2025)', a: 2,
+  s: '<p>Un docente de 5° Básico aborda el fútbol en la unidad de deportes colectivos.</p><p>¿Qué actividad es acorde con la etapa de desarrollo motor del nivel?</p>',
+  o: ['Patear un balón intentando botar conos a 10 m.', 'Superioridad numérica 3 contra 2, intentando marcar al arquero.', 'En círculo, pasar a un compañero que controla con borde interno, pasa y cambia de lugar.', 'En un cuadrado de 15 × 15 m, hacer goles en cualquiera de los cuatro arcos.'],
+  x: ['Es una tarea de precisión sin oposición.', 'Es más táctica y estructurada.', 'Clave de la propuesta 2025: combina habilidades específicas (control, pase y desplazamiento) en una tarea organizada. Ojo: en la ECEP 2024 esta misma pregunta tuvo clave oficial D.', 'Clave oficial de 2024: juego abierto con toma de decisiones. La propuesta 2025 marca C.'] },
+{ y: [2025], n: 13, d: '3.1', t: 'Golpe al balón en 3° Básico', a: 1,
+  s: '<p>En 3° Básico comienza la unidad de fútbol. Las primeras actividades buscan la práctica y mejora del <b>golpe al balón</b>.</p><p>¿Qué estrategia es la más adecuada para facilitar este fundamento técnico?</p>',
+  o: ['Juegos colectivos en equipos con un balón.', 'Trabajo individual y en parejas con balón, contra la pared y entre ellos.', 'Trabajo individual golpeando con la pelota objetos en movimiento.', 'Trabajo individual de control del balón.'],
+  x: ['Con un balón por equipo hay muy pocas repeticiones por estudiante.', 'Muchos contactos con el balón, con devolución de la pared o del compañero: maximiza la práctica del golpe en una situación simple.', 'Los objetos en movimiento agregan una dificultad prematura.', 'Trabaja el control, no el golpe.'] },
+{ y: [2025], n: 14, d: '3.1', t: 'Recursos para saltos y equilibrio', a: 1,
+  s: '<p>En 4° Básico, la docente desarrollará habilidades motrices centradas en <b>saltos y equilibrio</b>, para mejorar la coordinación y la precisión en los saltos.</p><p>¿Qué recursos didácticos debe utilizar?</p>',
+  o: ['Bancos suecos.', 'Conos y aros.', 'Colchonetas de gimnasia.', 'Trampolines o colchonetas de salto.'],
+  x: ['Sirven para el equilibrio, pero no para la precisión del salto.', 'Los aros marcan dónde caer (precisión) y los conos delimitan recorridos: permiten secuencias de saltos y apoyos coordinados.', 'Son para volteos y caídas.', 'Buscan altura, no precisión.'] },
+{ y: [2025], n: 17, d: '3.1', t: 'Minibásquetbol: adaptarse a los compañeros', a: 2,
+  s: '<p>En 4° Básico, una unidad de juegos colectivos a través del minibásquetbol busca que los estudiantes <b>adapten sus acciones motrices según las decisiones de sus compañeros</b> durante el juego.</p><p>¿Qué recurso didáctico es coherente con el objetivo?</p>',
+  o: ['Señales auditivas que marcan los tiempos de rotación entre estaciones de juego.', 'Balones con relieve superficial que mejoran la adherencia en el pase.', 'Pecheras reversibles bicolor que permiten identificar cambios de equipo en situaciones de transición.', 'Marcadores móviles que delimitan zonas de intervención restringida para ciertos roles.'],
+  x: ['Organizan el tiempo, no la interacción.', 'Mejoran la técnica de agarre.', 'Permiten reconocer rápidamente compañeros y rivales cuando cambian los equipos, lo que obliga a leer el juego y adaptarse.', 'Restringen las acciones en vez de favorecer la adaptación.'] },
+{ y: [2025], n: 18, d: '2.2', t: 'Danza nacional: acción conjunta', a: 1,
+  s: '<p>Un docente quiere que sus estudiantes ejecuten con precisión una danza tradicional (el pequén), combinando secuencias coreográficas, variaciones rítmicas y movimiento expresivo. Persisten dificultades en la <b>acción conjunta</b> y en transmitir la esencia de la danza con el gesto y la postura.</p><p>¿Qué aspecto debe fortalecer para mejorar la ejecución colectiva y la expresividad?</p>',
+  o: ['Ritmo y comprensión musical.', 'Coordinación y sincronización.', 'Habilidades de movimiento básicas.', 'Sentido dramático del gesto.'],
+  x: ['Es la base, pero el problema descrito es la acción conjunta.', 'Clave de la propuesta. La ejecución colectiva depende de coordinarse y sincronizarse con la pareja y el grupo.', 'Ya las dominan.', 'Distractor fuerte: atiende la expresividad, pero no la acción conjunta.'] },
+{ y: [2025], n: 19, d: '1.2', t: 'Tríceps sural en el pie de apoyo', a: 0,
+  s: '<p>Una secuencia de tres imágenes muestra un pateo. En la última, mientras la pierna que patea termina el golpe, el jugador se eleva sobre la punta del pie de apoyo, con el talón despegado del suelo.</p><p>¿Qué acción cumple el tríceps sural en la pierna de apoyo?</p>',
+  o: ['Flexión plantar.', 'Extensión plantar.', 'Pronación de tobillo.', 'Supinación de tobillo.'],
+  x: ['Gemelos y sóleo (tríceps sural) elevan el talón y llevan la punta del pie hacia abajo: flexión plantar.', 'Distractor: algunos textos la llaman «extensión del tobillo», pero el término correcto es flexión plantar.', 'No es la acción principal del tríceps sural.', 'No es la acción principal del tríceps sural.'] },
+{ y: [2025], n: 21, d: '2.2', t: 'Danza sin carácter zoomórfico', a: 1,
+  s: '<p>¿Cuál de las siguientes danzas <b>no</b> tiene un carácter zoomórfico (imitación de un animal)?</p>',
+  o: ['El pavo.', 'El gato.', 'El pequén.', 'El guachitorito.'],
+  x: ['Imita el cortejo del pavo.', 'Pese al nombre, el gato es una danza de pareja suelta con pañuelo que no imita al animal.', 'Imita los movimientos del pequén, un ave pequeña.', 'Imita al toro (embestidas).'] },
+{ y: [2025], n: 26, d: '1.2', t: 'Sistema energético en los 800 m', a: 1,
+  s: '<p>¿Qué sistema energético predomina en una carrera de 800 metros planos?</p>',
+  o: ['Anaeróbico aláctico (fosfágenos).', 'Anaeróbico láctico (glucolítico).', 'Aeróbico (oxidativo).', 'Exclusivamente la oxidación de grasas.'],
+  x: ['Sostiene solo los primeros segundos.', 'Clave de la propuesta. Un esfuerzo muy intenso de 1:40 a 3 min depende en gran parte de la glucólisis anaeróbica. En rigor, el aporte aeróbico también es alto: es una prueba mixta.', 'Aporta mucho, pero la intensidad exige la vía láctica.', 'Las grasas no sostienen esta intensidad.'] },
+{ y: [2025], n: 27, d: '2.3', t: 'Relevos: orden para reforzar', a: 0,
+  s: '<p>En 6° Básico, en una carrera de relevos 4 × 100, algunos entregan el testimonio fuera de la zona de transferencia, a otros se les cae y algunos no alcanzan la velocidad del compañero, por lo que no hay entrega. Esto desmotiva al curso.</p><p>¿En qué orden se deberían reforzar las habilidades?</p>',
+  o: ['Zona de transferencia → técnica de pase del testimonio → sincronización y ritmo de carrera → velocidad y aceleración.', 'Técnica de pase del testimonio → zona de transferencia → sincronización y ritmo → velocidad y aceleración.', 'Sincronización y ritmo → velocidad y aceleración → zona de transferencia → técnica de pase.', 'Técnica de pase → sincronización y ritmo → velocidad y aceleración → zona de transferencia.'],
+  x: ['Primero la regla que da sentido a la entrega (dónde), luego el gesto (cómo), después la coordinación entre corredores y al final la velocidad.', 'Invierte los dos primeros.', 'Empieza por lo más complejo.', 'Deja la zona al final, cuando es la base de una entrega válida.'] },
+{ y: [2025], n: 28, d: '3.2', t: 'Pases en movimiento entre conos', a: 1,
+  s: '<p>Para mejorar la coordinación óculo-manual y el manejo de la pelota, el docente arma un circuito en que los estudiantes deben pasar y recibir mientras se desplazan entre conos.</p><p>¿Con qué fase del aprendizaje motor se relaciona la actividad?</p>',
+  o: ['Fase cognoscitiva.', 'Fase asociativa.', 'Fase autónoma.', 'Fase de adquisición.'],
+  x: ['Supone que aún no comprenden el gesto.', 'Ya ejecutan el pase y lo refinan en condiciones más exigentes pero controladas (desplazamiento, circuito): fase asociativa.', 'Sería aplicarlo en juego real, con oposición.', 'No es una fase del modelo de Fitts y Posner.'] },
+{ y: [2025], n: 29, d: '2.1', t: 'Actividad para la amplitud', a: 1,
+  s: '<p>¿Qué actividad mejora el principio de juego de la <b>amplitud</b> en estudiantes que practican fútbol?</p>',
+  o: ['Cancha dividida en tres zonas (defensa, medio y ataque): el balón debe pasar de una zona a otra hasta el gol.', 'Equipos de 7: un arquero, cuatro de campo y dos ubicados en las líneas laterales, uno a cada lado. El gol vale si los de campo dan y reciben un pase de los laterales.', 'Un equipo de 4 defiende 4 porterías y otro de 3 defiende 3 porterías.', 'Equipos de 6 sin arquero, con portería reducida: el gol vale si todo el equipo pasó la mitad de la cancha.'],
+  x: ['Trabaja la progresión o profundidad.', 'Obliga a usar las bandas para que el gol valga: desarrolla la amplitud.', 'Trabaja la orientación y el cambio de frente.', 'Trabaja el apoyo y el bloque ofensivo.'] }
+]);
+
+</script>
+<script>
 /* Preguntas nuevas, estilo ECEP: situaciones de aula, 4 alternativas plausibles y una sola correcta.
    Formato: { d, t, a, s, o:[4], x:[4] } */
 NADD([
@@ -1999,7 +2085,9 @@ const SUB = { '1.1': 'Desarrollo motor', '1.2': 'Sistemas del ejercicio', '1.3':
 const DOMN = { 1: 'Aptitud física, salud y bienestar', 2: 'Manifestaciones de la motricidad', 3: 'Enseñanza-aprendizaje' };
 const SUBS = Object.keys(SUB);
 const L = 'ABCD';
-const YEARS = [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024];
+const YEARS = [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025];
+const PROP = 2025; // prueba propuesta, aún no oficial
+const yName = y => (y === PROP ? y + ' (propuesta)' : String(y));
 const SIM_N = 60, SIM_T = 9000;
 const $app = document.getElementById('app');
 const dom = s => s[0];
@@ -2061,7 +2149,7 @@ function pick(pool, n) {
   return [...unseen, ...wrong, ...rest].slice(0, n);
 }
 const chip = d => `<span class="chip c${dom(d)}">${d} · ${SUB[d]}</span>`;
-const origin = q => q.src === 'ofi' ? 'ECEP ' + q.years.join(' · ') : 'Pregunta nueva';
+const origin = q => q.src === 'ofi' ? 'ECEP ' + q.years.map(yName).join(' · ') : 'Pregunta nueva';
 const fmt = s => { s = Math.max(0, Math.round(s)); const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = s % 60; return (h ? h + ':' : '') + String(m).padStart(h ? 2 : 1, '0') + ':' + String(x).padStart(2, '0'); };
 
 /* ---------- motor de preguntas ---------- */
@@ -2282,11 +2370,11 @@ function viewOficiales() {
   let h = `<h2>Pruebas oficiales</h2><p class="lead">Las pruebas de Educación Física (Educación Básica) publicadas por el CPEIP, en su orden original y con la clave oficial. Cada alternativa tiene su explicación. Se omitieron solo las preguntas que dependen por completo de una imagen. Donde la clave oficial es discutible, la explicación lo dice.</p><div class="cards">`;
   YEARS.forEach(y => {
     const ex = examOf(y), r = S.ofi[y];
-    h += `<button class="card" data-y="${y}"><span class="k">ECEP ${y}</span><span class="d">${ex.length} de ${examLen(y)} preguntas${y === 2023 ? '. Es idéntica a la 2022' : ''}</span>${r ? `<span class="muted">Tu último intento: ${r.c}/${r.n}</span>` : ''}</button>`;
+    h += `<button class="card" data-y="${y}"><span class="k">ECEP ${yName(y)}</span><span class="d">${ex.length} de ${examLen(y)} preguntas${y === 2023 ? '. Es idéntica a la 2022' : ''}${y === PROP ? '. Reconstruida por docentes; aún no es oficial' : ''}</span>${r ? `<span class="muted">Tu último intento: ${r.c}/${r.n}</span>` : ''}</button>`;
   });
   h += '</div><p class="note" style="margin-top:18px">Fuente: pruebas y claves publicadas por el CPEIP (Mineduc). Muchas preguntas se repiten de un año a otro: el origen de cada una indica todos los años en que apareció.</p>';
   $app.innerHTML = h;
-  $app.querySelectorAll('[data-y]').forEach(b => b.onclick = () => { const y = +b.dataset.y; start({ mode: 'ofi', year: y, title: 'ECEP ' + y, home: 'oficiales', items: examOf(y) }); });
+  $app.querySelectorAll('[data-y]').forEach(b => b.onclick = () => { const y = +b.dataset.y; start({ mode: 'ofi', year: y, title: 'ECEP ' + yName(y), home: 'oficiales', items: examOf(y) }); });
 }
 function viewEstudio(id) {
   const les = ESTUDIO.find(l => l.id === id);
